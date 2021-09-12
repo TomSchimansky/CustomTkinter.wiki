@@ -1,1 +1,1 @@
-[**Documentation**](https://github.com/TomSchimansky/CustomTkinter#documentation---customtkinter-elements)
+[-> **Documentation** <-](https://github.com/TomSchimansky/CustomTkinter#documentation---customtkinter-elements)
