@@ -3,6 +3,6 @@
 * Simple tutorial
 * Advanced tutorial
 ###
-* CTk Widgets
+* ### CTk Widgets
   * CTk
   * CTkToplevel
