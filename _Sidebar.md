@@ -5,7 +5,7 @@
 * Advanced tutorial
 ###
 ### CTk Widgets
-  * CTk
+  * CTk (tkinter.Tk)
   * CTkToplevel
   * CTkFrame
   * CTkButton
