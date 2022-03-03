@@ -25,3 +25,4 @@ and all arguments of `tkinter.Frame`
 ```python
 frame.configure(fg_color=..., bg_color=..., corner_radius=...)
 ```
+and all methods of `tkinter.Frame`
