@@ -12,13 +12,13 @@ root_tk = customtkinter.CTk()
 
 root_tk.mainloop()
 ```
-<summary>Show all arguments and methods:</summary>
+All Arguments
 
 argument | value
 --- | ---
 bg_color or bg | tuple: (light_color, dark_color) or single color
 
-CTk Methods:
+Methods:
 
 ```python
 root_tk = customtkinter.CTk()
