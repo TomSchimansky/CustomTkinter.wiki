@@ -7,8 +7,8 @@ import customtkinter
 
 
 class ExampleApp(customtkinter.CTk):
-    def __init__(self, *args, **kwargs):
-        super().__init__(*args, **kwargs)
+    def __init__(self):
+        super().__init__()
 
         self.geometry("500x400")
 
