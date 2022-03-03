@@ -1,24 +1,46 @@
-You can use the normal ``tkinter.Tk`` class to create the root window,
-but if you want a background color that changes with the appearance mode and a dark title-bar on macOS,
-you should use the `customtkinter.CTk` class which behaves exactly like the normal Tk
-class, except that you can also set a tuple color as bg color.
+Theoretically you could also use the normal `tkinter.Tk` class to create a window and place CTK widgets on it,
+but it is highly recommended to use the `cuatomtkinter.CTk` to create the window if you use CustomTkinter.
+Because only with the `CTk` window you get a dark window background and header which adapts to the dark/light mode
+set by `customtkinter.set_appearance_mode(...)`.
 
-Example Code:
+Apart from the changing background and header color, the `CTk` class behaves exactly like the `tkinter.Tk` class.
+
+***
+#### Example Code:
 
 ```python
 root_tk = customtkinter.CTk()
+root_tk.geometry(f"{600}x{500}")
+root_tk.title("CTk example")
 
 ... program ...
 
 root_tk.mainloop()
 ```
-All Arguments:
+```python
+class App(customtkinter.CTk)
+    def __init__(self):
+        super().__init__()
+
+        self.geometry(f"{600}x{500}")
+        self.title("CTk example")
+
+    ... program ...
+
+app = App()
+app.mainloop()
+```
+***
+#### Arguments:
 
 argument | value
 --- | ---
 bg_color or bg | tuple: (light_color, dark_color) or single color
 
-Methods:
+and all arguments from `tkinter.Tk`
+
+***
+#### Methods:
 
 ```python
 root_tk = customtkinter.CTk()
@@ -26,3 +48,4 @@ root_tk = customtkinter.CTk()
 root_tk.configure(bg_color="gray20")
 root_tk.configure(bg_color=(<light-mode color>, <dark-mode color>))
 ```
+and all methods from `tkinter.Tk`
