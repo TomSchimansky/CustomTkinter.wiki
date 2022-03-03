@@ -1,9 +1,10 @@
 # CustomTkinter Docs
 
+### Tutorial and Information
 * Simple tutorial
 * Advanced tutorial
 ###
-* ### CTk Widgets
+### CTk Widgets
   * CTk
   * CTkToplevel
   * CTkFrame
