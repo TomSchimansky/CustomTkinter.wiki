@@ -7,7 +7,7 @@
 ### CTk Widgets
   * [CTk (tkinter.Tk)](https://github.com/TomSchimansky/CustomTkinter/wiki/CTk-(tkinter.Tk))
   * [CTkToplevel](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkToplevel)
-  * CTkFrame
+  * [CTkFrame](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkFrame)
   * CTkButton
   * CTkLabel
   * CTkEntry
