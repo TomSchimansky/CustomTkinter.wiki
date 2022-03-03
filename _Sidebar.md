@@ -11,7 +11,9 @@
   * CTkButton
   * CTkLabel
   * CTkEntry
+  * CTkSwitch
   * CTkSlider
   * CTkProgressBar
   * CTkCheckBox
+  * CTkRadioButton
   * CTkInputDialog
