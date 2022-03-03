@@ -1,6 +1,7 @@
 # CustomTkinter Docs
 
 ### Tutorial and Information
+* Home
 * Simple tutorial
 * Advanced tutorial
 ###
