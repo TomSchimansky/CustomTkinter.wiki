@@ -25,7 +25,9 @@ class App(customtkinter.CTk)
         self.geometry(f"{600}x{500}")
         self.title("CTk example")
 
-    ... program ...
+        ... create widgets ...
+
+    ... program methods ...
 
 app = App()
 app.mainloop()
