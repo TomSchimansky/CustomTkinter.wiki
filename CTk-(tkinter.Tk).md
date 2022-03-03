@@ -5,7 +5,6 @@ set by `customtkinter.set_appearance_mode(...)`.
 
 Apart from the changing background and header color, the `CTk` class behaves exactly like the `tkinter.Tk` class.
 
-***
 #### Example Code:
 
 ```python
@@ -32,7 +31,7 @@ class App(customtkinter.CTk)
 app = App()
 app.mainloop()
 ```
-***
+
 #### Arguments:
 
 argument | value
@@ -41,7 +40,6 @@ bg_color or bg | tuple: (light_color, dark_color) or single color
 
 and all arguments from `tkinter.Tk`
 
-***
 #### Methods:
 
 ```python
