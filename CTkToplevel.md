@@ -12,8 +12,8 @@ class ExampleApp(customtkinter.CTk):
 
         self.geometry("500x400")
 
-        self.button_1 = customtkinter.CTkButton(self, text="Create CTkToplevel", command=self.create_toplevel)
-        self.button_1.pack(side="top", padx=40, pady=40)
+        self.button = customtkinter.CTkButton(self, text="Create Toplevel", command=self.create_toplevel)
+        self.button.pack(side="top", padx=40, pady=40)
 
     def create_toplevel(self):
         window = customtkinter.CTkToplevel(self)
