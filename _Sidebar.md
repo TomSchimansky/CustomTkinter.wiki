@@ -1,6 +1,4 @@
-# CustomTkinter
-
-***
+# CustomTkinter Docs
 
 * Simple tutorial
 * Advanced tutorial
