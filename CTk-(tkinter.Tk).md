@@ -12,7 +12,7 @@ root_tk = customtkinter.CTk()
 
 root_tk.mainloop()
 ```
-All Arguments
+All Arguments:
 
 argument | value
 --- | ---
