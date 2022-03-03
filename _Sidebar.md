@@ -1,7 +1,7 @@
 # CustomTkinter Docs
 
 ### Tutorial and Information
-* Home
+* [Home](https://github.com/TomSchimansky/CustomTkinter/wiki/CustomTkinter-Documentation-and-Tutorial)
 * Simple tutorial
 * Advanced tutorial
 ###
