@@ -10,7 +10,7 @@
   * [CTkToplevel](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkToplevel)
   * [CTkFrame](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkFrame)
   * [CTkButton](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkButton)
-  * CTkLabel
+  * [CTkLabel](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkLabel)
   * CTkEntry
   * CTkSwitch
   * CTkSlider
