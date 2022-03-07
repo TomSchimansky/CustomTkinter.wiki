@@ -2,6 +2,8 @@
 
 ### Tutorial and Information
 * [Home](https://github.com/TomSchimansky/CustomTkinter/wiki/Home)
+* [Themes](https://github.com/TomSchimansky/CustomTkinter/wiki/Themes)
+* [Appearance mode](https://github.com/TomSchimansky/CustomTkinter/wiki/AppearanceMode)
 * Simple tutorial
 * Advanced tutorial
 ###
