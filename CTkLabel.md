@@ -10,7 +10,7 @@ Customized:
 text_var = tkinter.StringVar(value="CTkLabel")
 
 label = customtkinter.CTkLabel(master=root_tk,
-                               textvariable= text_var,
+                               variable=text_var,
                                width=120,
                                height=25,
                                fg_color=("white", "gray75"),
