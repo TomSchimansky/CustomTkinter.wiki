@@ -12,9 +12,9 @@
   * [CTkButton](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkButton)
   * [CTkLabel](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkLabel)
   * [CTkEntry](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkEntry)
-  * CTkSwitch
-  * CTkSlider
-  * CTkProgressBar
-  * CTkCheckBox
-  * CTkRadioButton
-  * CTkInputDialog
+  * [CTkSwitch](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkSwitch)
+  * [CTkSlider](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkSlider)
+  * [CTkProgressBar](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkProgressBar)
+  * [CTkCheckBox](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkCheckBox)
+  * [CTkRadioButton](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkRadioButton)
+  * [CTkInputDialog](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkInputDialog)
