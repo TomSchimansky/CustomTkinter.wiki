@@ -10,9 +10,6 @@ button.pack(padx=20, pady=10)
 
 Customized:
 ```python
-def button_event():
-    print("button pressed")
-
 button = customtkinter.CTkButton(master=root_tk,
                                  width=120,
                                  height=32,
