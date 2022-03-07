@@ -32,3 +32,5 @@ app.mainloop()
 argument | value
 --- | ---
 bg_color or bg | tuple: (light_color, dark_color) or single color
+
+and all arguments and methods of `tkinter.Toplevel`.
