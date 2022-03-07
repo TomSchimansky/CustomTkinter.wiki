@@ -1,5 +1,14 @@
 #### Example Code:
+Default theme:
+```python
+def button_event():
+    print("button pressed")
 
+button = customtkinter.CTkButton(master=root_tk, text="CTkButton", command=button_event)
+button.pack(padx=20, pady=10)
+```
+
+Customized:
 ```python
 def button_event():
     print("button pressed")
