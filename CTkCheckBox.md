@@ -27,6 +27,7 @@ bg_color | background color, tuple: (light_color, dark_color) or single color, d
 border_color | border color, tuple: (light_color, dark_color) or single color
 hover_color | hover color, tuple: (light_color, dark_color) or single color
 text_color | text color, tuple: (light_color, dark_color) or single color
+text_color_disabled | text color when disabled, tuple: (light_color, dark_color) or single color
 text_font | button text font, tuple: (font_name, size)
 hover | enable/disable hover effect: True, False
 state | tkinter.NORMAL (standard) or tkinter.DISABLED (not clickable, darker color)
