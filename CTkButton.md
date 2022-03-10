@@ -37,6 +37,7 @@ bg_color | background color, tuple: (light_color, dark_color) or single color
 border_color | border color, tuple: (light_color, dark_color) or single color
 hover_color | hover color, tuple: (light_color, dark_color) or single color
 text_color | text color, tuple: (light_color, dark_color) or single color
+text_color_disabled | text color when disabled, tuple: (light_color, dark_color) or single color
 text_font | button text font, tuple: (font_name, size), (set negative size value for size in pixels)
 hover | enable/disable hover effect: True, False
 image | put an image on the button, removes the text, must be class PhotoImage
