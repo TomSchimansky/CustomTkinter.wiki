@@ -4,6 +4,7 @@
 * [Home](https://github.com/TomSchimansky/CustomTkinter/wiki/Home)
 * [Themes and Colors](https://github.com/TomSchimansky/CustomTkinter/wiki/Themes)
 * [Appearance mode](https://github.com/TomSchimansky/CustomTkinter/wiki/AppearanceMode)
+* [Packaging (.exe or .app)](https://github.com/TomSchimansky/CustomTkinter/wiki/Packaging)
 
 ###
 ### CTk Widgets
