@@ -20,3 +20,4 @@
   * [CTkCheckBox](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkCheckBox)
   * [CTkRadioButton](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkRadioButton)
   * [CTkInputDialog](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkInputDialog)
+
