@@ -11,7 +11,11 @@ pip show customtkinter
 Then you get a location, for example: `c:\users\<usern_ame>\appdata\local\programs\python\python310\lib\site-packages`
 Then you can add the library folder like this: `--add-data "C:/Users/test4/AppData/Local/Programs/Python/Python310/Lib/site-packages/customtkinter;customtkinter/"`
 
-For the full command you get something like this:
+With Auto Py to Exe you would do it like this:
+
+![Bildschirmfoto 2022-03-22 um 19 47 32](https://user-images.githubusercontent.com/66446067/159553835-29a8dcfc-91b6-4610-a1bf-ef0c24c21988.png)
+
+**For the full command you get something like this:**
 ```
 pyinstaller --noconfirm --onedir --windowed --add-data "<CustomTkinter Location>/customtkinter;customtkinter/"  "<Path to Python Script>"
 ```
