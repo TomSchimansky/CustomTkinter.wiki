@@ -8,8 +8,9 @@ You can find the install location of the customtkinter library with the followin
 ```
 pip show customtkinter
 ```
-Then you get a location, for example: `c:\users\<usern_ame>\appdata\local\programs\python\python310\lib\site-packages`
-Then you can add the library folder like this: `--add-data "C:/Users/test4/AppData/Local/Programs/Python/Python310/Lib/site-packages/customtkinter;customtkinter/"`
+A Location will be shown, for example: `c:\users\<user_name>\appdata\local\programs\python\python310\lib\site-packages`
+
+Then add the library folder like this: `--add-data "C:/Users/<user_name>/AppData/Local/Programs/Python/Python310/Lib/site-packages/customtkinter;customtkinter/"`
 
 With Auto Py to Exe you would do it like this:
 
