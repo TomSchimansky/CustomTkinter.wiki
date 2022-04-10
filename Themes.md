@@ -10,7 +10,7 @@ button = customtkinter.CTkButton(root_tk, fg_color="red")  # single color name
 
 button = customtkinter.CTkButton(root_tk, fg_color="#FF0000")  # single hex string
 
-button = customtkinter.CTkButton(root_tk, fg_color=("#db3e39", "#821d1a"))  # tuple color
+button = customtkinter.CTkButton(root_tk, fg_color=("#DB3E39", "#821D1A"))  # tuple color
 ```
 
 ## Themes
