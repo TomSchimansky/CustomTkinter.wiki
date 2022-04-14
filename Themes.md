@@ -15,3 +15,21 @@ button = customtkinter.CTkButton(root_tk, fg_color=("#DB3E39", "#821D1A"))  # tu
 
 ## Themes
 
+By default all colours are set by the color theme. Currently there a three themes available: `"blue"`, `"dark-blue"` and `"green"`, where "blue" is the standard theme. All themes provide tuple colors for a light and dark [appearance mode](https://github.com/TomSchimansky/CustomTkinter/wiki/AppearanceMode). 
+
+You can set the theme at the beginning of your programming like the following:
+```python
+import customtkinter
+
+customtkinter.set_default_color_theme("dark-blue")  # Themes: "blue" (standard), "green", "dark-blue"
+```
+
+## Custom Themes
+
+A theme is described by a .json file like this: [dark-blue.json](https://github.com/TomSchimansky/CustomTkinter/blob/master/customtkinter/assets/themes/dark-blue.json).
+You can also create your own theme, so that you don't have to set the styling for every widget manually. Just copy the .json file above and change the values. Then you can load the new theme by passing the path to your .json file to the `.set_default_color_theme` method:
+```python
+import customtkinter
+
+customtkinter.set_default_color_theme("path/to/your/custom_theme.json")
+```   
