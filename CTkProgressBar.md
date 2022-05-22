@@ -18,6 +18,7 @@ fg_color | foreground color, tuple: (light_color, dark_color) or single color
 bg_color | background color, tuple: (light_color, dark_color) or single color
 border_color | slider border color, tuple: (light_color, dark_color) or single color
 progress_color | progress color, tuple: (light_color, dark_color) or single color
+orientation | "horizontal" (standard) or "vertical"
 
 #### Methods:
 ```Python
