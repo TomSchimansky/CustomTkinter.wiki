@@ -40,7 +40,10 @@ and all arguments if `tkinter.Entry`
 ```python
 CTkEntry.delete(...)  # like the standard tkinter Entry...
 CTkEntry.insert(...)
-CTkEntry.configure(fg_color=..., text_color=..., corner_radius=...)
+
+CTkEntry.configure(state=..., fg_color=..., text_color=..., corner_radius=...)
+
 text = CTkEntry.get()
+state = CTkEntry.state
 ```
 and all methods if `tkinter.Entry`
