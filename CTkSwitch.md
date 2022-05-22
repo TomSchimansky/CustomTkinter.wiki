@@ -36,6 +36,7 @@ command | function will be called when the checkbox is clicked
 variable | Tkinter variable to control or read checkbox state
 onvalue | string or int for variable in checked state
 offvalue | string or int for variable in unchecked state
+state | "normal" (standard) or "disabled" (not clickable)
 
 #### Methods:
 ```python
