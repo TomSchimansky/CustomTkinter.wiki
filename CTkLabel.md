@@ -23,7 +23,7 @@ label.place(relx=0.5, rely=0.5, anchor=tkinter.CENTER)
 argument | value
 --- | ---
 master | root, tkinter.Frame or CTkFrame
-variable | tkinter.StringVar object
+textvariable | tkinter.StringVar object
 text | string
 width | label width in px
 height | label height in px
