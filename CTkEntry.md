@@ -21,7 +21,7 @@ entry.place(relx=0.5, rely=0.5, anchor=tkinter.CENTER)
 argument | value
 --- | ---
 master | root, tkinter.Frame or CTkFrame
-variable | tkinter.StringVar object
+textvariable | tkinter.StringVar object
 width | entry width in px
 height | entry height in px
 corner_radius | corner radius in px
