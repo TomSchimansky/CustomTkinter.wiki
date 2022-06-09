@@ -11,7 +11,7 @@ entry = customtkinter.CTkEntry(master=root_tk,
                                placeholder_text="CTkEntry",
                                width=120,
                                height=25,
-                               border_width=2
+                               border_width=2,
                                corner_radius=10)
 entry.place(relx=0.5, rely=0.5, anchor=tkinter.CENTER)
 ```
