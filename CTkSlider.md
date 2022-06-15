@@ -28,6 +28,7 @@ border_color | slider border color, normally transparent (None)
 button_color | color of the slider button, tuple: (light_color, dark_color) or single color
 button_hover_color | hover color, tuple: (light_color, dark_color) or single color
 orientation | "horizontal" (standard) or "vertical"
+state | "normal" or "disabled" (not clickable)
 
 #### Methods:
 ```python
