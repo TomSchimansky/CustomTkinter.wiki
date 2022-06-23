@@ -52,6 +52,7 @@ hover | enable/disable hover effect: True, False
 state | "normal" (standard) or "disabled" (not clickable, darker color)
 command | function will be called when the dropdown is clicked 
 variable | StringVar to control or get the current text
+values | list of strings with values that appear in the option menu dropdown
 
 #### Methods:
 ```python
