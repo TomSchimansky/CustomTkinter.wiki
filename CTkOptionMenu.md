@@ -58,5 +58,6 @@ values | list of strings with values that appear in the option menu dropdown
 ```python
 current_value = optionmenu.get()
 optionmenu.set(new_value)
-optionmenu.configure(...)
+optionmenu.configure(values=["new value 1", "new value 2"])
+optionmanu.configure(...)
 ```
