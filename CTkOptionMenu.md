@@ -53,6 +53,7 @@ state | "normal" (standard) or "disabled" (not clickable, darker color)
 command | function will be called when the dropdown is clicked 
 variable | StringVar to control or get the current text
 values | list of strings with values that appear in the option menu dropdown
+dynamic_resizing | enable/disable automatic resizing of optiomenu when text is too big to fit: True (standard), False
 
 #### Methods:
 ```python
