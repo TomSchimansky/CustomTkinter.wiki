@@ -4,6 +4,7 @@ All colors of the CTk widgets can be customised, the appropriate arguments can b
 
 <img width="600" alt="" src="https://user-images.githubusercontent.com/66446067/175815578-1bd77d47-5cda-4c71-94c2-fb58fd8813a0.png">
 
+####
 The colors can either be set to a single color name (`"red"`), a single hex color string (`"#FF0000"`) or a tuple color for a light mode color and dark mode color (`("red", "darkred")`). The current color will then be picked by the widget automatically according to the current [appearance mode](https://github.com/TomSchimansky/CustomTkinter/wiki/AppearanceMode). So by using the tuple color, the widgets can have different colors in light and dark appearance mode. If you use a single color then this color will be used for both light and dark appearance mode.
 
 Example:
