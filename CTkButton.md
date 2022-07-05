@@ -47,8 +47,7 @@ state | tkinter.NORMAL (standard) or tkinter.DISABLED (not clickable, darker col
 #### Methods:
 
 ```python
-CTkButton.set_text(new_text)
-CTkButton.set_image(new_image)
+CTkButton.configure(image=new_image)
 CTkButton.configure(text=new_text)
 CTkButton.configure(bg_color=new_bg_color,
                     fg_color=new_fg_color,
