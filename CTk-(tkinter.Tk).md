@@ -1,5 +1,5 @@
 Theoretically you could also use the normal `tkinter.Tk` class to create a window and place CTK widgets on it,
-but it is highly recommended to use the `cuatomtkinter.CTk` to create the window if you use CustomTkinter.
+but it is highly recommended to use the `customtkinter.CTk` to create the window if you use CustomTkinter.
 Because only with the `CTk` window you get a dark window background and header which adapts to the dark/light mode
 set by `customtkinter.set_appearance_mode(...)`.
 
