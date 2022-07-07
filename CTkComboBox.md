@@ -50,7 +50,7 @@ text_color_disabled | text color when disabled, tuple: (light_color, dark_color)
 text_font | button text font, tuple: (font_name, size)
 dropdown_text_font | button text font, tuple: (font_name, size)
 hover | enable/disable hover effect: True, False
-state | "normal" (standard) or "disabled" (not clickable, darker color)
+state | "normal" (standard), "disabled" (not clickable, darker color), "readonly"
 command | function will be called when the dropdown is clicked 
 variable | StringVar to control or get the current text
 
