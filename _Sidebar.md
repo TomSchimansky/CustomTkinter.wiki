@@ -1,11 +1,15 @@
 # CustomTkinter Docs
 
-### Tutorial and Information
+### General Information
 * [Home](https://github.com/TomSchimansky/CustomTkinter/wiki/Home)
 * [Themes and Colors](https://github.com/TomSchimansky/CustomTkinter/wiki/Themes)
 * [Appearance mode](https://github.com/TomSchimansky/CustomTkinter/wiki/AppearanceMode)
 * [Packaging (.exe or .app)](https://github.com/TomSchimansky/CustomTkinter/wiki/Packaging)
 * [HighDPI and Scaling](https://github.com/TomSchimansky/CustomTkinter/wiki/Scaling)
+
+###
+### Tutorial
+* [App structure and Layout](https://github.com/TomSchimansky/CustomTkinter/wiki/AppStrucureAndLayout)
 
 ###
 ### CTk Widgets
