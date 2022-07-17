@@ -34,6 +34,9 @@ if __name__ == "__main__":
 Now we use the `grid` geometry manager to create a 2x2 grid system. The first row gets a weight of 1 so it will expand. The second row has a default weight of 0 and will only be as big as it needs to be to fit the widgets inside of it. Both columns get an equal weight of 1 so that they expand equally and fill the window.
 
 The textbook has a column span of 2 so it will fill the first row completely. By setting sticky to `nsew`, we force the textbook to stick to all edges of the grid cells it is in. It will expand and completely fill the first row. So set the x-padding to 20 on both sides and the y-padding to (20, 0) so that there is no padding at the bottom. (It will come from the buttons and the entry in the second row)
+
+The entry and button get a padding of 20 on all sides and a sticky of `ew`, so that they will expand horizontally and fill the whole grid cell they are in.
+
 ```python
 import customtkinter
 
