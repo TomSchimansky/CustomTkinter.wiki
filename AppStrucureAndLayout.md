@@ -1,7 +1,7 @@
 ### Recommendations
 Unless your program isn't just a test, you should always structure you're app into classes which inherit from `customtkinter.CTk` for the main window and `customtinter.CTkToplevel` or `customtkinter.CTkFrame` for toplevel windows or frames. By doing so you will get clear and readable code and an expandable app.
 
-⚠️⚠️⚠️ Writing UI code without classes and in single .py file with global variables like it's often done is a pain to read and very bad coding style!
+⚠️⚠️⚠️ Writing a lot of UI code without classes and in single .py file with global variables like it's often done is a pain to read and very bad coding style!
 
 The second recommendation is to never use the `.place()` geometry manager, but to use `.pack()` for very small apps or `.grid()` in every other case. The problem with `.place()` is that it seems simple at the beginning, when you just place a few widgets on a window. But you block yourself from extending your app. If you want to insert a widget at the top, you have to correct the positions of every other widgets below. With `grid` or `pack` all the widgets move and align automatically with a given padding and min/max size. By using `place` you will never get a consistent padding and a responsive window.
 
