@@ -1,5 +1,5 @@
 ### Recommendations
-Unless your program isn't just a test, you should always structure you're app into classes which inherit from `customtkinter.CTk` for the main window and `customtinter.CTkToplevel` or `customtkinter.CTkFrame` for toplevel windows or frames. By doing so you will get clear and readable code and an expandable app.
+Unless your program is just a test, you should always structure you're app into classes which inherit from `customtkinter.CTk` for the main window and `customtinter.CTkToplevel` or `customtkinter.CTkFrame` for toplevel windows or frames. By doing so you will get clear and readable code and an expandable app.
 
 ⚠️⚠️⚠️ Writing a lot of UI code without classes and in single .py file with global variables like it's often done is a pain to read and very bad coding style!
 
