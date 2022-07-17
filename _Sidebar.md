@@ -9,7 +9,7 @@
 
 ###
 ### Tutorial
-* [App structure and layout](https://github.com/TomSchimansky/CustomTkinter/wiki/AppStrucureAndLayout)
+* [App structure and layout](https://github.com/TomSchimansky/CustomTkinter/wiki/App-structure-and-layout)
 
 ###
 ### CTk Widgets
