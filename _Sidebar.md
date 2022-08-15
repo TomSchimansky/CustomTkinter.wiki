@@ -10,7 +10,7 @@
 ###
 ### Tutorial
 * [App structure and layout](https://github.com/TomSchimansky/CustomTkinter/wiki/App-structure-and-layout)
-* [Group widgets into frames](https://github.com/TomSchimansky/CustomTkinter/wiki/Group-widgets-into-frames)
+* [Multiple frames](https://github.com/TomSchimansky/CustomTkinter/wiki/Multiple-frames)
 
 ###
 ### CTk Widgets
