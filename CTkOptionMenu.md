@@ -1,5 +1,5 @@
 
-<img width="600" alt="Bildschirmfoto 2022-08-15 um 18 54 01" src="https://user-images.githubusercontent.com/66446067/184679804-6b8e4793-9ce4-4b50-b969-84979975cd7e.png">
+<img width="600" alt="Bildschirmfoto 2022-08-15 um 18 55 27" src="https://user-images.githubusercontent.com/66446067/184679996-865768b5-7611-44b1-971b-74b3d8a70dea.png">
 
 #### Example Code:
 Without variable:
