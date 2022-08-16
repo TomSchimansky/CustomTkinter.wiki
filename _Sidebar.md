@@ -14,7 +14,7 @@
 
 ###
 ### CTk Widgets
-  * [CTk (tkinter.Tk)](https://github.com/TomSchimansky/CustomTkinter/wiki/CTk-(tkinter.Tk))
+  * [CTk (tkinter.Tk)](https://github.com/TomSchimansky/CustomTkinter/wiki/CTk-(Main Window))
   * [CTkToplevel](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkToplevel)
   * [CTkFrame](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkFrame)
   * [CTkScrollbar](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkScrollbar)
