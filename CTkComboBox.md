@@ -51,7 +51,7 @@ text_font | button text font, tuple: (font_name, size)
 dropdown_text_font | button text font, tuple: (font_name, size)
 hover | enable/disable hover effect: True, False
 state | "normal" (standard), "disabled" (not clickable, darker color), "readonly"
-command | function will be called when the dropdown is clicked 
+command | function will be called when the dropdown is clicked manually
 variable | StringVar to control or get the current text
 
 #### Methods:
