@@ -38,22 +38,6 @@ onvalue | string or int for variable in checked state
 offvalue | string or int for variable in unchecked state
 state | "normal" (standard) or "disabled" (not clickable)
 
-#### Methods:
-```python
-switch_1.get()  # 1 or 0 (checked or not checked)
-switch_1.select()  # turns on switch
-switch_1.deselect()  # turns off switch
-switch_1.toggle()  # change check state of switch
-switch_1.configure(text=new_text)
-switch_1.configure(fg_color=...,
-                   progress_color=...,
-                   button_color=...,
-                   button_hover_color=...,
-                   border_color=...,
-                   border_width=...)
-switch_1.configure(command=new_command)
-```
-
 ### Methods:
 
 - #### .configure(attribute=value, ...)
