@@ -53,3 +53,23 @@ switch_1.configure(fg_color=...,
                    border_width=...)
 switch_1.configure(command=new_command)
 ```
+
+### Methods:
+
+- #### .configure(attribute=value, ...)
+    All attributes can be configured and updated.
+    ```python
+    ctk_switch.configure(fg_color=..., progress_color=..., command=..., text=..., ...)
+    ```
+
+- #### .get()
+    Get current value of switch, 1 or 0 (checked or not checked).
+
+- #### .select()
+    Turn on switch (set value to 1), command will not be triggered.
+
+- #### .deselect()
+    Turn off switch (set value to 0), command will not be triggered.
+
+- #### .toggle()
+    Flip current value of switch, command will not be triggered.
