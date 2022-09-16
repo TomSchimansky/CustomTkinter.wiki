@@ -56,4 +56,4 @@ state | "normal" (standard) or "disabled" (not clickable)
     Turn off switch (set value to 0), command will not be triggered.
 
 - #### .toggle()
-    Flip current value of switch, command will not be triggered.
+    Flip current value of switch, command will be triggered.
