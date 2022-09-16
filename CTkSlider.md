@@ -1,4 +1,4 @@
-#### Example Code:
+### Example Code:
 Default theme:
 ```python
 def slider_event(value):
@@ -8,7 +8,7 @@ slider = customtkinter.CTkSlider(master=root_tk, from_=0, to=100, command=slider
 slider.place(relx=0.5, rely=0.5, anchor=tkinter.CENTER)
 ```
 
-#### Arguments:
+### Arguments:
 
 argument | value
 --- | ---
@@ -30,26 +30,23 @@ button_hover_color | hover color, tuple: (light_color, dark_color) or single col
 orientation | "horizontal" (standard) or "vertical"
 state | "normal" or "disabled" (not clickable)
 
-#### Methods:
+### Methods:
+
+#### .configure()
+'''python
+ctk_slider.configure(fg_color=..., progress_color=..., button_color=..., ...)
+'''
+All attributes can be configure.
 
 
+#### .set()
+'''python
+ctk_slider.set(value)
+'''
+Set slider to specific value (range 0-1).
 
-```python
-CTkSlider.configure(fg_color=...,
-                    progress_color=...,
-                    button_color=...,
-                    button_hover_color=...,
-                    border_color=...)
-
-CTkSlider.configure(border_width=...,
-                    from_=...,
-                    to=...,
-                    number_of_steps=...,
-                    command=...,
-                    variable=...)
-
-value = CTkSlider.get()
-CTkSlider.set(value)
-```
-
-</details>
+#### .get()
+'''python
+value = ctk_slider.get()
+'''
+Get current value of slider (range 0-1).
