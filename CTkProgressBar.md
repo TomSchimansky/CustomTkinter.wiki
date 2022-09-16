@@ -20,13 +20,25 @@ border_color | slider border color, tuple: (light_color, dark_color) or single c
 progress_color | progress color, tuple: (light_color, dark_color) or single color
 orientation | "horizontal" (standard) or "vertical"
 
-#### Methods:
-```Python
-progressbar.configure(fg_color=...,
-                      border_color=...,
-                      progress_color=...,
-                      border_witdh=...,
-                      variable=...)
+### Methods:
 
-progressbar.set(value)
-```
+- #### .configure(attribute=value, ...)
+    All attributes can be configured and updated.
+    ```python
+    ctk_progressbar.configure(fg_color=..., progress_color=..., number_of_steps=None, ...)
+    ```
+
+- #### .set(value)
+    Set progress bar to specific value (range set by `_from` and `to` attributes).
+
+- #### .get()
+    Get current value of progress bar.
+    ```python
+    value = ctk_progressbar.get()
+    ```
+
+- #### .start()
+    Start automatic progress. Speed is set by `indeterminate_speed` and `determinate_speed` attributes, default is 1. If mode is set to "indeterminate", the progress bar will oscillate, otherwise it will fill up and then repeat.
+
+- #### .stop()
+    Stop automatic progress.
