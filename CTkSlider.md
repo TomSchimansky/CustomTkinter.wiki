@@ -33,20 +33,20 @@ state | "normal" or "disabled" (not clickable)
 ### Methods:
 
 #### .configure()
-'''python
+```python
 ctk_slider.configure(fg_color=..., progress_color=..., button_color=..., ...)
-'''
+```
 All attributes can be configure.
 
 
 #### .set()
-'''python
+```python
 ctk_slider.set(value)
-'''
+```
 Set slider to specific value (range 0-1).
 
 #### .get()
-'''python
+```python
 value = ctk_slider.get()
-'''
+```
 Get current value of slider (range 0-1).
