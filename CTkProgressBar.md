@@ -18,8 +18,8 @@ fg_color | foreground color, tuple: (light_color, dark_color) or single color
 bg_color | background color, tuple: (light_color, dark_color) or single color
 border_color | slider border color, tuple: (light_color, dark_color) or single color
 progress_color | progress color, tuple: (light_color, dark_color) or single color
-orientation | "horizontal" (standard) or "vertical"
-mode | "determinate" for linear progress, "indeterminate" for unknown progress
+orientation | "horizontal" (default) or "vertical"
+mode | "determinate" for linear progress (default), "indeterminate" for unknown progress
 determinate_speed | speed for automatic progress in determinate mode started by .start(), default is 1
 indeterminate_speed | speed for automatic progress in indeterminate mode started by .start(), default is 1
 
