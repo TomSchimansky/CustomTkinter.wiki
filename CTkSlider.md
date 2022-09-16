@@ -33,6 +33,7 @@ state | "normal" or "disabled" (not clickable)
 #### Methods:
 
 
+
 ```python
 CTkSlider.configure(fg_color=...,
                     progress_color=...,
