@@ -32,14 +32,13 @@ state | "normal" or "disabled" (not clickable)
 
 ### Methods:
 
-* #### .configure()
-   ```python
-   ctk_slider.configure(fg_color=..., progress_color=..., button_color=..., ...)
-   ```
-   All attributes can be configure.
+- #### .configure()
+```python
+ctk_slider.configure(fg_color=..., progress_color=..., button_color=..., ...)
+```
+All attributes can be configure.
 
-
-* #### .set()
+- #### .set()
 ```python
 ctk_slider.set(value)
 ```
