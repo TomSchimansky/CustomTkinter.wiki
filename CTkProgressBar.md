@@ -45,3 +45,6 @@ indeterminate_speed | speed for automatic progress in indeterminate mode started
 
 - #### .stop()
     Stop automatic progress.
+
+- #### .step()
+    Do single step manually otherwise done by .start() and .stop() automatic loop. Step size is set by determinate_speed and indeterminate_speed attributes.
