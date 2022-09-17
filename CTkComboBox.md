@@ -66,7 +66,7 @@ combobox.configure(...)
 - #### .configure(attribute=value, ...)
     All attributes can be configured and updated.
     ```python
-    ctk_progressbar.configure(state=..., command=..., values=[...], variable=..., ...)
+    ctk_combobox.configure(state=..., command=..., values=[...], variable=..., ...)
     ```
 
 - #### .set(value)
