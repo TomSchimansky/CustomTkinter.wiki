@@ -54,13 +54,6 @@ state | "normal" (standard), "disabled" (not clickable, darker color), "readonly
 command | function will be called when the dropdown is clicked manually
 variable | StringVar to control or get the current text
 
-#### Methods:
-```python
-current_value = combobox.get()
-combobox.set(new_value)
-combobox.configure(...)
-```
-
 ### Methods:
 
 - #### .configure(attribute=value, ...)
