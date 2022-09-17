@@ -36,18 +36,22 @@ variable | Tkinter variable to control or read checkbox state
 onvalue | string or int for variable in checked state
 offvalue | string or int for variable in unchecked state
 
-#### Methods:
-```python
-CTkCheckBox.get()  # 1 or 0 (checked or not checked)
-CTkCheckBox.select()  # turns on checkbox
-CTkCheckBox.deselect()  # turns off checkbox
-CTkCheckBox.toggle()  # change check state of checkbox
-CTkCheckBox.configure(text=new_text)
-CTkCheckBox.configure(bg_color=new_bg_color,
-                      fg_color=new_fg_color,
-                      hover_color=new_hover_color,
-                      text_color=new_text_color)
-CTkCheckBox.configure(state=tkinter.DISABLED)
-CTkCheckBox.configure(state=tkinter.NORMAL)
-checkbox_state = CTkCheckBox.state
-```
+### Methods:
+
+- #### .configure(attribute=value, ...)
+    All attributes can be configured and updated.
+    ```python
+    ctk_switch.configure(fg_color=..., progress_color=..., command=..., text=..., ...)
+    ```
+
+- #### .get()
+    Get current value, 1 or 0 (checked or not checked).
+
+- #### .select()
+    Turn on checkbox (set value to 1), command will not be triggered.
+
+- #### .deselect()
+    Turn off checkbox (set value to 0), command will not be triggered.
+
+- #### .toggle()
+    Flip current value, command will be triggered.
