@@ -60,3 +60,17 @@ current_value = combobox.get()
 combobox.set(new_value)
 combobox.configure(...)
 ```
+
+### Methods:
+
+- #### .configure(attribute=value, ...)
+    All attributes can be configured and updated.
+    ```python
+    ctk_progressbar.configure(state=..., command=..., values=[...], variable=..., ...)
+    ```
+
+- #### .set(value)
+    Set combobox to specific string value. Value don't has to be part of the values list.
+
+- #### .get()
+    Get current string value of combobox entry.
