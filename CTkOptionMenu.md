@@ -55,10 +55,16 @@ variable | StringVar to control or get the current text
 values | list of strings with values that appear in the option menu dropdown
 dynamic_resizing | enable/disable automatic resizing of optiomenu when text is too big to fit: True (standard), False
 
-#### Methods:
-```python
-current_value = optionmenu.get()
-optionmenu.set(new_value)
-optionmenu.configure(values=["new value 1", "new value 2"])
-optionmanu.configure(...)
-```
+### Methods:
+
+- #### .configure(attribute=value, ...)
+    All attributes can be configured and updated.
+    ```python
+    ctk_combobox.configure(state=..., command=..., values=[...], variable=..., ...)
+    ```
+
+- #### .set(value)
+    Set optionemnu to specific string value. Value don't has to be part of the values list.
+
+- #### .get()
+    Get current string value of optionmenu.
