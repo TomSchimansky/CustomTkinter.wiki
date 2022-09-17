@@ -41,7 +41,7 @@ offvalue | string or int for variable in unchecked state
 - #### .configure(attribute=value, ...)
     All attributes can be configured and updated.
     ```python
-    ctk_switch.configure(fg_color=..., progress_color=..., command=..., text=..., ...)
+    ctk_checkbox.configure(fg_color=..., command=..., text=..., ...)
     ```
 
 - #### .get()
