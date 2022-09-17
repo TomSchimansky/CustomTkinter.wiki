@@ -42,17 +42,19 @@ command | function will be called when the checkbox is clicked
 variable | Tkinter variable to control or read checkbox state
 value | string or int value for variable when RadioButton is clicked
 
-#### Methods:
-```python
-radiobutton.invoke()  # simulate user click
-radiobutton.select()  # turns on checkbox
-radiobutton.deselect()  # turns off checkbox
+### Methods:
 
-radiobutton.configure(text=new_text)
-radiobutton.configure(fg_color=new_fg_color,
-                      hover_color=new_hover_color,
-                      text_color=new_text_color)
-radiobutton.configure(state=tkinter.DISABLED)
-radiobutton.configure(state=tkinter.NORMAL)
-radiobutton_state = radiobutton.state
-```
+- #### .configure(attribute=value, ...)
+    All attributes can be configured and updated.
+    ```python
+    ctk_radiobutton.configure(fg_color=..., command=..., text=..., ...)
+    ```
+
+- #### .select()
+    Select radio button (set value to 1), command will not be triggered.
+
+- #### .deselect()
+    Deselect radio button (set value to 0), command will not be triggered.
+
+- #### .invoke()
+    Same action as if user would click the radio button, command will be triggered.
