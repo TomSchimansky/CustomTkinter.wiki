@@ -44,16 +44,22 @@ image | put an image on the button, removes the text, must be class PhotoImage
 compound | set image orientation if image and text are given ("top", "left", "bottom", "right")
 state | tkinter.NORMAL (standard) or tkinter.DISABLED (not clickable, darker color)
 
-#### Methods:
+### Methods:
 
-```python
-CTkButton.configure(image=new_image)
-CTkButton.configure(text=new_text)
-CTkButton.configure(bg_color=new_bg_color,
-                    fg_color=new_fg_color,
-                    hover_color=new_hover_color,
-                    text_color=new_text_color)
-CTkButton.configure(state=tkinter.DISABLED)
-CTkButton.configure(state=tkinter.NORMAL)
-button_state = CTkButton.state
-```
+- #### .configure(attribute=value, ...)
+    All attributes can be configured and updated.
+    ```python
+    ctk_switch.configure(border_width=new_borderwidth)
+    ctk_switch.configure(image=new_image)
+    ctk_switch.configure(text=new_text)
+    ctk_switch.configure(command=callback_function)
+    ...
+    ```
+
+- #### .cget(attribute)
+    Pass attribute name as string and get current value of attribute. 
+    ```python
+    state = ctk_switch.cget("state")
+    text = ctk_switch.cget("text")
+    ...
+    ```
