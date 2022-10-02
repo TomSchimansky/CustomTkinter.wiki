@@ -11,7 +11,7 @@
 ### Tutorial
 * [App structure and layout](https://github.com/TomSchimansky/CustomTkinter/wiki/App-structure-and-layout)
 * [Multiple frames](https://github.com/TomSchimansky/CustomTkinter/wiki/Multiple-frames)
-* [Create new widgets (Spinbox)](https://github.com/TomSchimansky/CustomTkinter/wiki/Multiple-frames)
+* [Create new widgets (Spinbox)](https://github.com/TomSchimansky/CustomTkinter/wiki/Create-new-widgets-(Spinbox))
 
 ###
 ### CTk Widgets
