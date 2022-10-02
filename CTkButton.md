@@ -42,7 +42,7 @@ text_font | button text font, tuple: (font_name, size), (set negative size value
 hover | enable/disable hover effect: True, False
 image | put an image on the button, removes the text, must be class PhotoImage
 compound | set image orientation if image and text are given ("top", "left", "bottom", "right")
-state | tkinter.NORMAL (standard) or tkinter.DISABLED (not clickable, darker color)
+state | "normal" (standard) or "disabled" (not clickable, darker color)
 
 ### Methods:
 
@@ -56,7 +56,7 @@ state | tkinter.NORMAL (standard) or tkinter.DISABLED (not clickable, darker col
     ...
     ```
 
-- #### .cget(attribute)
+- #### .cget(attribute_name)
     Pass attribute name as string and get current value of attribute. 
     ```python
     state = ctk_switch.cget("state")
