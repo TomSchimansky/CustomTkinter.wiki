@@ -49,17 +49,17 @@ state | "normal" (standard) or "disabled" (not clickable, darker color)
 - #### .configure(attribute=value, ...)
     All attributes can be configured and updated.
     ```python
-    ctk_switch.configure(border_width=new_borderwidth)
-    ctk_switch.configure(image=new_image)
-    ctk_switch.configure(text=new_text)
-    ctk_switch.configure(command=callback_function)
+    ctk_button.configure(border_width=new_borderwidth)
+    ctk_button.configure(image=new_image)
+    ctk_button.configure(text=new_text)
+    ctk_button.configure(command=callback_function)
     ...
     ```
 
 - #### .cget(attribute_name)
     Pass attribute name as string and get current value of attribute. 
     ```python
-    state = ctk_switch.cget("state")
-    text = ctk_switch.cget("text")
+    state = ctk_button.cget("state")
+    text = ctk_button.cget("text")
     ...
     ```
