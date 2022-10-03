@@ -70,3 +70,15 @@ fg_color | window background color, tuple: (light_color, dark_color) or single c
 
 - #### .after(milliseconds, command)
     Execute command after milliseconds without blocking the main loop.
+
+- #### .withdraw()
+    Hide window and icon. Restore it with .deiconify().
+
+- #### .iconify()
+    Iconifies the window. Restore it with .deiconify().
+
+- #### .deiconify()
+    Deiconify the window.
+
+- #### .state()
+    Returns the window state: `'normal', 'iconic' or 'withdrawn'`
