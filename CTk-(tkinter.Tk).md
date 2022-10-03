@@ -36,16 +36,34 @@ app.mainloop()
 
 argument | value
 --- | ---
-bg_color or bg | tuple: (light_color, dark_color) or single color
+fg_color | window background color, tuple: (light_color, dark_color) or single color
 
-and all arguments from `tkinter.Tk`
+### Methods:
 
-#### Methods:
+- #### .configure(attribute=value, ...)
+    All attributes can be configured and updated.
+    ```python
+    app.configure(fg_color=new_fg_color)
+    ```
 
-```python
-root_tk = customtkinter.CTk()
-# configure bg color with single or tuple color
-root_tk.configure(bg_color="gray20")
-root_tk.configure(bg_color=(<light-mode color>, <dark-mode color>))
-```
-and all methods from `tkinter.Tk`
+- #### .cget(attribute_name)
+    Pass attribute name as string and get current value of attribute. 
+    ```python
+    fg_color = app.cget("fg_color")
+    ...
+    ```
+
+- #### .geomtry(geometry_string)
+    Set geometry and positions of the window like this: `"<width>x<height>"` or `"<width>x<height>+<x_pos>+<y_pos>"`
+
+- #### .minsize(width, height)
+    Set minimal window size.
+
+- #### .maxsize(width, height)
+    Set max window size.
+
+- #### .resizable(width, height)
+    Define, if width and/or height should be resizablee with bool values.
+
+- #### .after(milliseconds, command)
+    Execute command after milliseconds without blocking the main loop.
