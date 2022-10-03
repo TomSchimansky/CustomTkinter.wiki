@@ -8,13 +8,13 @@ Apart from the changing background and header color, the `CTk` class behaves exa
 #### Example Code:
 
 ```python
-root_tk = customtkinter.CTk()
-root_tk.geometry(f"{600}x{500}")
-root_tk.title("CTk example")
+app = customtkinter.CTk()
+app.geometry(f"{600}x{500}")
+app.title("CTk example")
 
 ... program ...
 
-root_tk.mainloop()
+app.mainloop()
 ```
 ```python
 class App(customtkinter.CTk)
@@ -52,6 +52,9 @@ fg_color | window background color, tuple: (light_color, dark_color) or single c
     fg_color = app.cget("fg_color")
     ...
     ```
+
+- #### .title(string)
+    Set title of window.
 
 - #### .geomtry(geometry_string)
     Set geometry and positions of the window like this: `"<width>x<height>"` or `"<width>x<height>+<x_pos>+<y_pos>"`
