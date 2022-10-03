@@ -33,7 +33,9 @@ placeholder_text | hint on the entry input (disappears when selected), default i
 text_font | entry text font, tuple: (font_name, size)
 state | "normal" (standard) or "disabled" (not clickable)
 
-and all arguments if `tkinter.Entry`
+and the following arguments of the tkinter.Entry class:
+
+`"exportselection", "insertborderwidth", "insertofftime", "insertontime", "insertwidth", "justify", "selectborderwidth", "show", "takefocus", "validate", "validatecommand", "xscrollcommand"`
 
 ### Methods:
 
