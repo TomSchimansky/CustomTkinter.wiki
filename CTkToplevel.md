@@ -1,6 +1,6 @@
 CTkToplevel works exactly like the `Tkinter.Toplevel`, and should be used to create more than one window.
 
-#### Example Code:
+### Example Code:
 ```python
 import tkinter
 import customtkinter
@@ -28,9 +28,10 @@ app = ExampleApp()
 app.mainloop()
 ```
 The example code results in the following windows:
+
 ![Bildschirmfoto 2022-03-07 um 22 10 29](https://user-images.githubusercontent.com/66446067/157118345-de96d7f9-faf0-4da5-a901-f08f67f72ce9.png)
 
-#### Arguments:
+### Arguments:
 argument | value
 --- | ---
 fg_color | window background color, tuple: (light_color, dark_color) or single color
