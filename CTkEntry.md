@@ -1,4 +1,4 @@
-#### Example Code:
+### Example Code:
 Default theme:
 ```python
 entry = customtkinter.CTkEntry(master=root_tk, placeholder_text="CTkEntry")
@@ -16,7 +16,7 @@ entry = customtkinter.CTkEntry(master=root_tk,
 entry.place(relx=0.5, rely=0.5, anchor=tkinter.CENTER)
 ```
 
-#### Arguments
+### Arguments
 
 argument | value
 --- | ---
