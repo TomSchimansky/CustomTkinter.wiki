@@ -35,15 +35,45 @@ state | "normal" (standard) or "disabled" (not clickable)
 
 and all arguments if `tkinter.Entry`
 
-#### Methods:
+### Methods:
 
-```python
-CTkEntry.delete(...)  # like the standard tkinter Entry...
-CTkEntry.insert(...)
+- #### .configure(attribute=value, ...)
+    All attributes can be configured and updated.
+    ```python
+    ctk_entry.configure(state=new_state)
+    ctk_entry.configure(textvariable=textvariable)
+    ...
+    ```
 
-CTkEntry.configure(state=..., fg_color=..., text_color=..., corner_radius=...)
+- #### .cget(attribute_name)
+    Pass attribute name as string and get current value of attribute.
+    ```python
+    state = ctk_entry.cget("state")
+    ...
+    ```
 
-text = CTkEntry.get()
-state = CTkEntry.state
-```
-and all methods if `tkinter.Entry`
+- #### .bind(sequence=None, command=None, add=None)
+    Bind command function to event specified by sequence.
+
+- #### .delete(first_index, last_index=None)
+    Deletes characters from the widget, starting with the one at [index](https://anzeljg.github.io/rin2/book2/2405/docs/tkinter/entry.html#entry-index) first_index, up to but not including the character at position last_index. If the second argument is omitted, only the single character at position first is deleted.
+
+- #### .insert(index, string)
+    Inserts string before the character at the given [index](https://anzeljg.github.io/rin2/book2/2405/docs/tkinter/entry.html#entry-index).
+
+- #### .get()
+    Returns current string in the entry.
+
+- #### .focus()
+- #### .focus_force()
+- #### .index(index)
+- #### .icursor(index)
+- #### .select_adjust(index)
+- #### .select_from(index)
+- #### .select_clear()
+- #### .select_present()
+- #### .select_range(start_index, end_index)
+- #### .select_to(index)
+- #### .xview(index)
+- #### .xview_moveto(f)
+- #### .xview_scroll(number, what)
