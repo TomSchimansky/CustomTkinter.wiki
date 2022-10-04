@@ -1,4 +1,4 @@
-#### Example Code:
+### Example Code:
 Default theme:
 ```python
 label = customtkinter.CTkLabel(master=root_tk, text="CTkLabel")
@@ -18,7 +18,7 @@ label = customtkinter.CTkLabel(master=root_tk,
 label.place(relx=0.5, rely=0.5, anchor=tkinter.CENTER)
 ```
 
-#### Arguments:
+### Arguments:
 
 argument | value
 --- | ---
@@ -35,12 +35,21 @@ text_font | label text font, tuple: (font_name, size)
 
 and many arguments of `tkinter.Label`
 
-#### Methods:
+### Methods:
 
-```python
-CTkLabel.configure(text=new_text)
-CTkLabel.configure(fg_color=new_fg_color,
-                   bg_color=new_bg_color,
-                   text_color=new_text_color)
-```
-and many methods of `tkinter.Label`
+- #### .configure(attribute=value, ...)
+    All attributes can be configured and updated.
+    ```python
+    ctk_label.configure(text=new_text)
+    ...
+    ```
+
+- #### .cget(attribute_name)
+    Pass attribute name as string and get current value of attribute. 
+    ```python
+    text = ctk_label.cget("text")
+    ...
+    ```
+
+- #### .bind(sequence=None, command=None, add=None)
+    Bind events to the label.
