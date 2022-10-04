@@ -16,13 +16,12 @@ width | slider width in px
 height | slider height in px
 border_width | width of border in px
 fg_color | foreground color, tuple: (light_color, dark_color) or single color
-bg_color | background color, tuple: (light_color, dark_color) or single color
 border_color | border color, tuple: (light_color, dark_color) or single color
 
-and all arguments of `tkinter.Frame`
+### Methods:
 
-#### Methods:
-```python
-frame.configure(fg_color=..., bg_color=..., corner_radius=...)
-```
-and all methods of `tkinter.Frame`
+- #### .configure(attribute=value, ...)
+    All attributes can be configured and updated.
+
+- #### .cget(attribute_name)
+    Pass attribute name as string and get current value of attribute. 
