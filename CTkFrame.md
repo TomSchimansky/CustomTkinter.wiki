@@ -25,3 +25,5 @@ border_color | border color, tuple: (light_color, dark_color) or single color
 
 - #### .cget(attribute_name)
     Pass attribute name as string and get current value of attribute. 
+
+- #### .bind(sequence=None, command=None, add=None)
