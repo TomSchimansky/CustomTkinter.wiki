@@ -1,4 +1,4 @@
-#### Example Code:
+### Example Code:
 ```python
 frame = customtkinter.CTkFrame(master=root_tk,
                                width=200,
@@ -7,7 +7,7 @@ frame = customtkinter.CTkFrame(master=root_tk,
 frame.pack(padx=20, pady=20, sticky="nsew")
 ```
 
-#### Arguments:
+### Arguments:
 
 argument | value
 --- | ---
