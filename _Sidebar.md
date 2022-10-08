@@ -22,6 +22,7 @@
   * [CTkButton](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkButton)
   * [CTkLabel](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkLabel)
   * [CTkEntry](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkEntry)
+  * [CTkTextbox](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkTextbox)
   * [CTkOptionMenu](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkOptionMenu)
   * [CTkComboBox](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkComboBox)
   * [CTkSegmentedButton](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkSegmentedButton)
