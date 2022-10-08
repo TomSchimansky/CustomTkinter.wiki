@@ -24,6 +24,8 @@
   * [CTkEntry](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkEntry)
   * [CTkOptionMenu](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkOptionMenu)
   * [CTkComboBox](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkComboBox)
+  * [CTkSegmentedButton](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkSegmentedButton)
+  * [CTkTabview](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkTabview)
   * [CTkSwitch](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkSwitch)
   * [CTkSlider](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkSlider)
   * [CTkProgressBar](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkProgressBar)
