@@ -1,5 +1,7 @@
 ## Widget will be available with version 5.0.0!
 
+<img width="640" alt="Bildschirmfoto 2022-10-08 um 19 57 09" src="https://user-images.githubusercontent.com/66446067/194721043-a205646a-147c-44a3-a2d9-13ccd9f0241b.png">
+
 #### Example Code:
 Without variable:
 ```python
