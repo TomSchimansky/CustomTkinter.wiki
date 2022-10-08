@@ -1,10 +1,4 @@
-          
-
-
-
-
 ## Widget will be available with version 5.0.0!
-
 
 #### Example Code:
 Without variable:
