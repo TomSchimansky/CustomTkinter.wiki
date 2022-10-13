@@ -1,6 +1,6 @@
 ## Widget will be available with version 5.0.0!
 
-<img width="708" alt="Bildschirmfoto 2022-10-13 um 23 14 27" src="https://user-images.githubusercontent.com/66446067/195711943-1533bcc0-3203-4ed2-8dd1-dc653ae897f7.png">
+<img width="640" alt="Bildschirmfoto 2022-10-08 um 19 57 09" src="https://user-images.githubusercontent.com/66446067/194721043-a205646a-147c-44a3-a2d9-13ccd9f0241b.png">
 
 #### Example Code:
 Without variable:
