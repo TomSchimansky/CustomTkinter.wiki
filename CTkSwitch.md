@@ -17,11 +17,11 @@ switch_1.pack(padx=20, pady=10)
 
 argument | value
 --- | ---
-master | root, tkinter.Frame or CTkFrame
-text | string
-textvariable | Tkinter StringVar to control the text
-width | box width in px
-height | box height in px
+master | master widget 
+width | width of complete widget in px
+height | height of complete widget in px
+switch_width | width of switch in px
+switch_height | height of switch in px
 corner_radius | corner radius in px
 border_width | box border width in px
 fg_color | foreground (inside) color, tuple: (light_color, dark_color) or single color
@@ -31,6 +31,8 @@ button_color | color of button, tuple: (light_color, dark_color) or single color
 button_hover_color | hover color of button, tuple: (light_color, dark_color) or single color
 hover_color | hover color, tuple: (light_color, dark_color) or single color
 text_color | text color, tuple: (light_color, dark_color) or single color
+text | string
+textvariable | Tkinter StringVar to control the text
 text_font | button text font, tuple: (font_name, size)
 command | function will be called when the checkbox is clicked or .toggle() is called
 variable | Tkinter variable to control or read checkbox state
