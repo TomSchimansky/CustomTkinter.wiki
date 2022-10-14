@@ -1,5 +1,7 @@
 ## Widget will be available with version 5.0.0!
 
+<img width="311" alt="Bildschirmfoto 2022-10-14 um 19 15 30" src="https://user-images.githubusercontent.com/66446067/195904287-ce246bca-4b20-46d8-aa93-f2729e43449e.png">
+
 #### Example Code:
 ```python
 textbox = customtkinter.CTkTextbox(app)
