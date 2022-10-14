@@ -61,6 +61,9 @@ state | "normal" or "disabled"
 - #### .cget(attribute_name)
     Get values of all attributes specified as string.
 
+- #### .tab(name)
+    Returns reference to tab with given name.
+
 - #### .insert(index, name)
     Insert tab with name at position of index, name must be unique.
 
