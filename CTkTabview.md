@@ -63,6 +63,9 @@ state | "normal" or "disabled"
 
 - #### .tab(name)
     Returns reference to tab with given name.
+    ```python
+    button = customtkinter.CTkButton(master=tabview.tab("tab name"))
+    ```
 
 - #### .insert(index, name)
     Insert tab with name at position of index, name must be unique.
