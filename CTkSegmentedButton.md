@@ -68,5 +68,8 @@ dynamic_resizing | enable/disable automatic resizing when text is too big to fit
 - #### .insert(index, value)
     Insert new value at given index into segmented button. Value will be also inserted into the values list.
 
+- #### .move(new_index, value)
+    Move existing value to new index position.
+
 - #### .delete(value)
     Remove value from segmented button and values list. If value is currently selected, no button will be selected afterwards.
