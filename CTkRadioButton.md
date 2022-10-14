@@ -22,10 +22,10 @@ radiobutton_2.pack(padx=20, pady=10)
 argument | value
 --- | ---
 master | root, tkinter.Frame or CTkFrame
-text | string
-textvariable | Tkinter StringVar to control the text
-width | box width in px
-height | box height in px
+width | width of complete widget in px
+height | height of complete widget in px
+radiobutton_width | width of radiobutton in px
+radiobutton_height | height of radiobutton in px
 corner_radius | corner radius in px
 border_width_unchecked | border width in unchecked state in px
 border_width_checked | border width in checked state in px
@@ -35,6 +35,8 @@ border_color | border color, tuple: (light_color, dark_color) or single color
 hover_color | hover color, tuple: (light_color, dark_color) or single color
 text_color | text color, tuple: (light_color, dark_color) or single color
 text_color_disabled | text color when disabled, tuple: (light_color, dark_color) or single color
+text | string
+textvariable | Tkinter StringVar to control the text
 text_font | button text font, tuple: (font_name, size)
 hover | enable/disable hover effect: True, False
 state | tkinter.NORMAL (standard) or tkinter.DISABLED (not clickable, darker color)
