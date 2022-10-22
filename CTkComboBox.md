@@ -47,8 +47,8 @@ dropdown_hover_color | dropdown button hover color, tuple: (light_color, dark_co
 dropdown_text_color | dropdown text color, tuple: (light_color, dark_color) or single color
 text_color | text color, tuple: (light_color, dark_color) or single color
 text_color_disabled | text color when disabled, tuple: (light_color, dark_color) or single color
-text_font | button text font, tuple: (font_name, size)
-dropdown_text_font | button text font, tuple: (font_name, size)
+font | button text font, tuple: (font_name, size)
+dropdown_font | button text font, tuple: (font_name, size)
 hover | enable/disable hover effect: True, False
 state | "normal" (standard), "disabled" (not clickable, darker color), "readonly"
 command | function will be called when the dropdown is clicked manually
