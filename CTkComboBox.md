@@ -53,6 +53,7 @@ hover | enable/disable hover effect: True, False
 state | "normal" (standard), "disabled" (not clickable, darker color), "readonly"
 command | function will be called when the dropdown is clicked manually
 variable | StringVar to control or get the current text
+justify | "right", "left", "center", orientation of the text inside the entry, default is "left"
 
 ### Methods:
 
