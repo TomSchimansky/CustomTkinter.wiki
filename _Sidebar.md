@@ -34,3 +34,7 @@
   * [CTkProgressBar](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkProgressBar)
   * [CTkInputDialog](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkInputDialog)
 
+###
+### Utility
+  * [CTkFont](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkFont)
+  * [CTkImage](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkImage)
