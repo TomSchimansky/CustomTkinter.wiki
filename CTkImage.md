@@ -4,9 +4,9 @@ The CTkImage is not a widget itself, but a container for up to two PIL Image obj
 
 Create a CTkFont object:
 ```python
-image_1 = customtkinter.CTkImage(light_image=Image.open("<path to light mode image>"),
-                                 dark_image=Image.open("<path to dark mode image>"),
-                                 size=(30, 30))
+my_image = customtkinter.CTkImage(light_image=Image.open("<path to light mode image>"),
+                                  dark_image=Image.open("<path to dark mode image>"),
+                                  size=(30, 30))
 
 button = customtkinter.CTkButton(app, image=my_image)
 ```
