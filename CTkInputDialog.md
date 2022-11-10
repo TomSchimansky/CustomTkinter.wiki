@@ -12,7 +12,7 @@ app.geometry("400x300")
 
 
 def button_click_event():
-    dialog = customtkinter.CTkInputDialog(master=None, text="Type in a number:", title="Test")
+    dialog = customtkinter.CTkInputDialog(text="Type in a number:", title="Test")
     print("Number:", dialog.get_input())
 
 
@@ -28,12 +28,15 @@ This example code results in the following window and dialog:
 #### Arguments:
 argument | value
 --- | ---
-master | root, tkinter.Frame or CTkFrame
 title | string for the dialog title
 text | text for the dialog itself
-fg_color | fg_color of buttons, tuple: (light_color, dark_color) or single color
-hover_color | hover color of buttons, tuple: (light_color, dark_color) or single color
-border_color | border color of buttons, tuple: (light_color, dark_color) or single color
+fg_color | window color, tuple: (light_color, dark_color) or single color
+button_fg_color | color of buttons, tuple: (light_color, dark_color) or single color
+button_hover_color | hover color of buttons, tuple: (light_color, dark_color) or single color
+button_text_color | text color of buttons, tuple: (light_color, dark_color) or single color
+entry_fg_color | color of entry, tuple: (light_color, dark_color) or single color
+entry_border_color | border color of entry, tuple: (light_color, dark_color) or single color
+entry_text_color | text color of entry, tuple: (light_color, dark_color) or single color
 
 
 #### Methods:
