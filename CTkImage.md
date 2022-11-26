@@ -21,7 +21,7 @@ light_image | PIL Image object for light mode
 dark_image | PIL Image object for dark mode
 size | tuple (<width in px>, <height in px>) for rendering size independent of scaling
 
-If only `light_image` or only `dark_image` is given, the existing on will be used for both light and dark mode.
+If only `light_image` or only `dark_image` is given, the existing one will be used for both light and dark mode.
 
 
 ### Methods:
