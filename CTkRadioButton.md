@@ -37,7 +37,7 @@ text_color | text color, tuple: (light_color, dark_color) or single color
 text_color_disabled | text color when disabled, tuple: (light_color, dark_color) or single color
 text | string
 textvariable | Tkinter StringVar to control the text
-text_font | button text font, tuple: (font_name, size)
+font | button text font, tuple: (font_name, size)
 hover | enable/disable hover effect: True, False
 state | tkinter.NORMAL (standard) or tkinter.DISABLED (not clickable, darker color)
 command | function will be called when the checkbox is clicked 
