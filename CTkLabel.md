@@ -31,7 +31,7 @@ corner_radius | corner radius in px
 fg_color | foreground color, tuple: (light_color, dark_color) or single color
 bg_color | background color, tuple: (light_color, dark_color) or single color, default is None
 text_color | label text color, tuple: (light_color, dark_color) or single color
-text_font | label text font, tuple: (font_name, size)
+font | label text font, tuple: (font_name, size)
 
 and many arguments of `tkinter.Label`
 
