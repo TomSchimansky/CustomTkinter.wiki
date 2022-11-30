@@ -34,7 +34,7 @@ hover_color | hover color, tuple: (light_color, dark_color) or single color
 text_color | text color, tuple: (light_color, dark_color) or single color
 text | string
 textvariable | Tkinter StringVar to control the text
-text_font | button text font, tuple: (font_name, size)
+font | button text font, tuple: (font_name, size)
 command | function will be called when the checkbox is clicked or .toggle() is called
 variable | Tkinter variable to control or read checkbox state
 onvalue | string or int for variable in checked state
