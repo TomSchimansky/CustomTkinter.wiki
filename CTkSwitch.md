@@ -24,9 +24,10 @@ switch_width | width of switch in px
 switch_height | height of switch in px
 corner_radius | corner radius in px
 border_width | box border width in px
-fg_color | foreground (inside) color, tuple: (light_color, dark_color) or single color
 bg_color | background color, tuple: (light_color, dark_color) or single color, default is None
+fg_color | foreground (inside) color, tuple: (light_color, dark_color) or single color
 border_color | border color, tuple: (light_color, dark_color) or single color, default is None
+progress_color | color of switch when enabled, tuple: (light_color, dark_color) or single color, default is None
 button_color | color of button, tuple: (light_color, dark_color) or single color
 button_hover_color | hover color of button, tuple: (light_color, dark_color) or single color
 hover_color | hover color, tuple: (light_color, dark_color) or single color
