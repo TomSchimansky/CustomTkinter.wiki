@@ -17,7 +17,7 @@ app.title("CTk example")
 app.mainloop()
 ```
 ```python
-class App(customtkinter.CTk)
+class App(customtkinter.CTk):
     def __init__(self):
         super().__init__()
 
