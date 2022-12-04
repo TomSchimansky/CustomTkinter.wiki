@@ -23,7 +23,7 @@ height | box height in px
 corner_radius | corner radius in px
 border_width | border width in px
 border_spacing | minimum space between text and widget border, default is 3. Set to 0 for the text to touch the widget border (if corner_radius=0)
-fg_color | main widget color, tuple: (light_color, dark_color) or single color
+fg_color | main widget color, tuple: (light_color, dark_color) or single color or "transparent"
 border_color | border color, tuple: (light_color, dark_color) or single color
 text_color | text color, tuple: (light_color, dark_color) or single color
 scrollbar_color | main color of scrollbar, tuple: (light_color, dark_color) or single color
