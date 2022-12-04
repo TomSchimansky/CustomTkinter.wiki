@@ -30,7 +30,6 @@ height | button height in px
 corner_radius | corner radius in px
 border_width | button border width in px
 border_spacing | spacing between text and image and button border in px, default is 2
-bg_color | background color, tuple: (light_color, dark_color) or single color or "transparent"
 fg_color | forground color, tuple: (light_color, dark_color) or single color or "transparent"
 hover_color | hover color, tuple: (light_color, dark_color) or single color
 border_color | border color, tuple: (light_color, dark_color) or single color
