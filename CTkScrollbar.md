@@ -31,7 +31,7 @@ width | button width in px
 height | button height in px
 corner_radius | corner radius in px
 border_spacing | foreground space around the scrollbar in px (border)
-fg_color | forground color, tuple: (light_color, dark_color) or single color
+fg_color | forground color, tuple: (light_color, dark_color) or single color or "transparent"
 button_color | scrollbar color, tuple: (light_color, dark_color) or single color
 button_hover_color | scrollbar hover color, tuple: (light_color, dark_color) or single color
 minimum_pixel_length | minimum length of scrollbar in px
