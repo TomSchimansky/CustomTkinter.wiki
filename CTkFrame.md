@@ -15,7 +15,7 @@ master | root, Frame or Toplevel
 width | slider width in px
 height | slider height in px
 border_width | width of border in px
-fg_color | foreground color, tuple: (light_color, dark_color) or single color
+fg_color | foreground color, tuple: (light_color, dark_color) or single color or "transparent"
 border_color | border color, tuple: (light_color, dark_color) or single color
 
 ### Methods:
