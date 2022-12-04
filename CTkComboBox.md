@@ -38,7 +38,6 @@ height | box height in px
 corner_radius | corner radius in px
 border_width | border width in px
 fg_color | foreground (inside) color, tuple: (light_color, dark_color) or single color
-bg_color | background color, tuple: (light_color, dark_color) or single color, default is None
 border_color | border color, tuple: (light_color, dark_color) or single color
 button_color | right button color, tuple: (light_color, dark_color) or single color
 button_hover_color | hover color, tuple: (light_color, dark_color) or single color
