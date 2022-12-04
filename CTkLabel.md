@@ -28,8 +28,7 @@ text | string
 width | label width in px
 height | label height in px
 corner_radius | corner radius in px
-fg_color | foreground color, tuple: (light_color, dark_color) or single color
-bg_color | background color, tuple: (light_color, dark_color) or single color, default is None
+fg_color | foreground color, tuple: (light_color, dark_color) or single color or "transparent"
 text_color | label text color, tuple: (light_color, dark_color) or single color
 font | label text font, tuple: (font_name, size)
 
