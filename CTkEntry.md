@@ -25,8 +25,7 @@ textvariable | tkinter.StringVar object
 width | entry width in px
 height | entry height in px
 corner_radius | corner radius in px
-fg_color | foreground color, tuple: (light_color, dark_color) or single color
-bg_color | background color, tuple: (light_color, dark_color) or single color
+fg_color | foreground color, tuple: (light_color, dark_color) or single color or "transparent"
 text_color | entry text color, tuple: (light_color, dark_color) or single color
 placeholder_text_color | tuple: (light_color, dark_color) or single color
 placeholder_text | hint on the entry input (disappears when selected), default is None, don't works in combination with a textvariable
