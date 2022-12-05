@@ -22,9 +22,8 @@ from_ | lower slider value
 to | upper slider value
 number_of_steps | number of steps in which the slider can be positioned
 fg_color | foreground color, tuple: (light_color, dark_color) or single color
-progress_color | tuple: (light_color, dark_color) or single color, color of the slider line before the button
-bg_color | background color, tuple: (light_color, dark_color) or single color
-border_color | slider border color, normally transparent (None)
+progress_color | tuple: (light_color, dark_color) or single color or "transparent", color of the slider line before the button
+border_color | slider border color, tuple: (light_color, dark_color) or single color or "transparent", default is "transparent"
 button_color | color of the slider button, tuple: (light_color, dark_color) or single color
 button_hover_color | hover color, tuple: (light_color, dark_color) or single color
 orientation | "horizontal" (standard) or "vertical"
