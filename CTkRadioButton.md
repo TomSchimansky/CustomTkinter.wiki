@@ -30,7 +30,6 @@ corner_radius | corner radius in px
 border_width_unchecked | border width in unchecked state in px
 border_width_checked | border width in checked state in px
 fg_color | foreground (inside) color, tuple: (light_color, dark_color) or single color
-bg_color | background color, tuple: (light_color, dark_color) or single color, default is None
 border_color | border color, tuple: (light_color, dark_color) or single color
 hover_color | hover color, tuple: (light_color, dark_color) or single color
 text_color | text color, tuple: (light_color, dark_color) or single color
