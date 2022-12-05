@@ -37,7 +37,7 @@ border_width | space in px between buttons and the edges of the widget
 fg_color | color around the buttons, tuple: (light_color, dark_color) or single color
 selected_color | color of the selected button, tuple: (light_color, dark_color) or single color
 selected_hover_color | hover color of selected button, tuple: (light_color, dark_color) or single color
-unselected_color | color of the unselected buttons, tuple: (light_color, dark_color) or single color
+unselected_color | color of the unselected buttons, tuple: (light_color, dark_color) or single color or "transparent"
 unselected_hover_color | hover color of unselected buttons, tuple: (light_color, dark_color) or single color
 text_color | text color, tuple: (light_color, dark_color) or single color
 text_color_disabled | text color when disabled, tuple: (light_color, dark_color) or single color
