@@ -22,7 +22,7 @@ segemented_button_var = customtkinter.StringVar(value="Value 1")  # set initial 
 segemented_button = customtkinter.CTkComboBox(master=app,
                                               values=["Value 1", "Value 2", "Value 3"],
                                               variable=segemented_button_var)
-segemented_button(padx=20, pady=10)
+segemented_button.pack(padx=20, pady=10)
 ```
 
 #### Arguments:
