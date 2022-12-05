@@ -15,7 +15,6 @@ height | slider height in px
 border_width | border width in px
 corner_radius | corner_radius in px
 fg_color | foreground color, tuple: (light_color, dark_color) or single color
-bg_color | background color, tuple: (light_color, dark_color) or single color
 border_color | slider border color, tuple: (light_color, dark_color) or single color
 progress_color | progress color, tuple: (light_color, dark_color) or single color
 orientation | "horizontal" (default) or "vertical"
