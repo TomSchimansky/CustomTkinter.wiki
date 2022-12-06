@@ -64,3 +64,6 @@ anchor | alignment of text an image in button ("n", "ne", "e", "se", "s", "sw", 
     text = ctk_button.cget("text")
     ...
     ```
+
+- #### .invoke()
+    Calls command if button state is 'disabled'.
