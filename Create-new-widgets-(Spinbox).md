@@ -16,10 +16,6 @@ By doing this, you already have a widget that has a default size given by the de
 
 A simple implementation af a float based Spinbox could look like the following:
 ```python
-import customtkinter
-from typing import Union, Callable
-
-
 class FloatSpinbox(customtkinter.CTkFrame):
     def __init__(self, *args,
                  width: int = 100,
@@ -32,6 +28,8 @@ class FloatSpinbox(customtkinter.CTkFrame):
         self.step_size = step_size
         self.command = command
 
+        self.configure(fg_color=("gray78", "gray28"))  # set frame color
+
         self.grid_columnconfigure((0, 2), weight=0)  # buttons don't expand
         self.grid_columnconfigure(1, weight=1)  # entry expands
 
@@ -39,7 +37,7 @@ class FloatSpinbox(customtkinter.CTkFrame):
                                                        command=self.subtract_button_callback)
         self.subtract_button.grid(row=0, column=0, padx=(3, 0), pady=3)
 
-        self.entry = customtkinter.CTkEntry(self, width=width-(2*height), height=height-6, justify="right")
+        self.entry = customtkinter.CTkEntry(self, width=width-(2*height), height=height-6, border_width=0)
         self.entry.grid(row=0, column=1, columnspan=1, padx=3, pady=3, sticky="ew")
 
         self.add_button = customtkinter.CTkButton(self, text="+", width=height-6, height=height-6,
@@ -93,3 +91,5 @@ print(spinbox_1.get())
 
 app.mainloop()
 ```
+
+<img width="489" alt="Bildschirmfoto 2022-12-06 um 12 46 21" src="https://user-images.githubusercontent.com/66446067/205903318-b1489141-0459-4a7a-bbf6-b8df5279cbaf.png">
