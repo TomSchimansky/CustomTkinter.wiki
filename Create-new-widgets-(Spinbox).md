@@ -85,7 +85,7 @@ But with the above implementation you can use the spin box like the following:
 ```python
 app = customtkinter.CTk()
 
-spinbox_1 = FloatSpinbox(width=150, step_size=3)
+spinbox_1 = FloatSpinbox(app, width=150, step_size=3)
 spinbox_1.pack(padx=20, pady=20)
 
 spinbox_1.set(35)
