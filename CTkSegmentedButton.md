@@ -8,9 +8,9 @@ Without variable:
 def segmented_button_callback(value):
     print("segmented button clicked:", value)
 
-segemented_button = customtkinter.CTkOptionMenu(master=app,
-                                                values=["Value 1", "Value 2", "Value 3"],
-                                                command=segmented_button_callback)
+segemented_button = customtkinter. CTkSegmentedButton(master=app,
+                                                      values=["Value 1", "Value 2", "Value 3"],
+                                                      command=segmented_button_callback)
 segemented_button.pack(padx=20, pady=10)
 segemented_button.set("Value 1")  # set initial value
 ```
@@ -19,9 +19,9 @@ With variable:
 ```python
 segemented_button_var = customtkinter.StringVar(value="Value 1")  # set initial value
 
-segemented_button = customtkinter.CTkComboBox(master=app,
-                                              values=["Value 1", "Value 2", "Value 3"],
-                                              variable=segemented_button_var)
+segemented_button = customtkinter. CTkSegmentedButton(master=app,
+                                                      values=["Value 1", "Value 2", "Value 3"],
+                                                      variable=segemented_button_var)
 segemented_button.pack(padx=20, pady=10)
 ```
 
