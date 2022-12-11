@@ -31,7 +31,7 @@ indeterminate_speed | speed for automatic progress in indeterminate mode started
     ```
 
 - #### .set(value)
-    Set progress bar to specific value (range set by `_from` and `to` attributes).
+    Set progress bar to specific value (range 0 to 1).
 
 - #### .get()
     Get current value of progress bar.
