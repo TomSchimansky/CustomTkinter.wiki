@@ -13,7 +13,7 @@ slider.place(relx=0.5, rely=0.5, anchor=tkinter.CENTER)
 argument | value
 --- | ---
 master | root, tkinter.Frame or CTkFrame
-command | callback function, gest called when slider gets changed
+command | callback function, gets slider value as argument
 variable | tkinter.IntVar or tkinter.DoubleVar object
 width | slider width in px
 height | slider height in px
