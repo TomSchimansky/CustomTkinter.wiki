@@ -27,7 +27,7 @@ indeterminate_speed | speed for automatic progress in indeterminate mode started
 - #### .configure(attribute=value, ...)
     All attributes can be configured and updated.
     ```python
-    ctk_progressbar.configure(fg_color=..., progress_color=..., number_of_steps=None, ...)
+    ctk_progressbar.configure(fg_color=..., progress_color=..., ...)
     ```
 
 - #### .set(value)
