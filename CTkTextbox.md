@@ -26,8 +26,8 @@ border_spacing | minimum space between text and widget border, default is 3. Set
 fg_color | main widget color, tuple: (light_color, dark_color) or single color or "transparent"
 border_color | border color, tuple: (light_color, dark_color) or single color
 text_color | text color, tuple: (light_color, dark_color) or single color
-scrollbar_color | main color of scrollbar, tuple: (light_color, dark_color) or single color
-scrollbar_hover_color | hover color of scrollbar, tuple: (light_color, dark_color) or single color
+scrollbar_button_color | main color of scrollbar, tuple: (light_color, dark_color) or single color
+scrollbar_button_hover_color | hover color of scrollbar, tuple: (light_color, dark_color) or single color
 font | text font, tuple: (font_name, size)
 activate_scrollbars | default is True, set to False to prevent scrollbars from appearing
 state | "normal" (standard) or "disabled" (not clickable, read-only)
