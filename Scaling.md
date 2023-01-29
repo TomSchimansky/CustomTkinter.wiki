@@ -15,6 +15,5 @@ Then the window will be blurry on Windows with a scaling value of more than 100%
 In addition to the automatically detected scaling factor, you can also set your own scaling factors for the application like the following:
 ```python
 customtkinter.set_widget_scaling(float_value)  # widget dimensions and text size
-customtkinter.set_spacing_scaling(float_value)  # padding and place positions
 customtkinter.set_window_scaling(float_value)  # window geometry dimensions
 ```
