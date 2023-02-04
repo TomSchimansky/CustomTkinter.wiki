@@ -31,10 +31,11 @@ scrollbar_button_hover_color | hover color of scrollbar, tuple: (light_color, da
 font | text font, tuple: (font_name, size)
 activate_scrollbars | default is True, set to False to prevent scrollbars from appearing
 state | "normal" (standard) or "disabled" (not clickable, read-only)
+wrap | how to wrap text at end of line, default is 'char', other options are 'word' or 'none' for no wrapping at all and horizontal scrolling
 
 and the following arguments of the tkinter.Text class:
 
-`"autoseparators", "cursor", "exportselection", "insertborderwidth", "insertofftime", "insertontime", "insertwidth", "maxundo", "padx", "pady", "selectborderwidth", "spacing1", "spacing2", "spacing3", "state", "tabs", "takefocus", "undo", "wrap", "xscrollcommand", "yscrollcommand"`
+`"autoseparators", "cursor", "exportselection", "insertborderwidth", "insertofftime", "insertontime", "insertwidth", "maxundo", "padx", "pady", "selectborderwidth", "spacing1", "spacing2", "spacing3", "state", "tabs", "takefocus", "undo", "xscrollcommand", "yscrollcommand"`
 
 ### Methods:
 
