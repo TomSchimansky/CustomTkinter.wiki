@@ -1,9 +1,6 @@
 ### Example Code:
 ```python
-frame = customtkinter.CTkFrame(master=root_tk,
-                               width=200,
-                               height=200,
-                               corner_radius=10)
+frame = customtkinter.CTkFrame(master=root_tk, width=200, height=200, corner_radius=10)
 frame.pack(padx=20, pady=20, sticky="nsew")
 ```
 
