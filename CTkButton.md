@@ -43,7 +43,7 @@ state | "normal" (standard) or "disabled" (not clickable, darker color)
 hover | enable/disable hover effect: True, False
 command | callback function
 compound | set image orientation if image and text are given ("top", "left", "bottom", "right")
-anchor | alignment of text an image in button ("n", "ne", "e", "se", "s", "sw", "w", "nw")
+anchor | alignment of text an image in button ("n", "ne", "e", "se", "s", "sw", "w", "nw", "center")
 
 ### Methods:
 
