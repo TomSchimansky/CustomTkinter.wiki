@@ -1,9 +1,10 @@
 CTkToplevel works exactly like the `Tkinter.Toplevel`, and should be used to create more than one window.
 
 ### Example Code:
+
+The following example shows how to create a secondar toplevel window, whch can be opened from the main app widnow. Before the toplevel window gets created, it is checked if the window already exists, to prevent opening the same window multiple times.
 ```python
 import customtkinter
-
 
 class ToplevelWindow(customtkinter.CTkToplevel):
     def __init__(self, *args, **kwargs):
@@ -12,7 +13,6 @@ class ToplevelWindow(customtkinter.CTkToplevel):
 
         self.label = customtkinter.CTkLabel(self, text="ToplevelWindow")
         self.label.pack(padx=20, pady=20)
-
 
 class App(customtkinter.CTk):
     def __init__(self, *args, **kwargs):
@@ -29,7 +29,6 @@ class App(customtkinter.CTk):
             self.toplevel_window = ToplevelWindow(self)  # create window if its None or destroyed
         else:
             self.toplevel_window.focus()  # if window exists focus it
-
 
 if __name__ == "__main__":
     app = App()
