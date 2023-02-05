@@ -18,6 +18,7 @@
   * [CTk (main window)](https://github.com/TomSchimansky/CustomTkinter/wiki/CTk-(tkinter.Tk))
   * [CTkToplevel (additional windows)](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkToplevel)
   * [CTkFrame](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkFrame)
+  * [CTkScrollableFrame](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkScrollableFrame)
   * [CTkTabview](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkTabview)
   * [CTkTextbox](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkTextbox)
   * [CTkScrollbar](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkScrollbar)
