@@ -9,8 +9,8 @@ frame.pack(padx=20, pady=20, sticky="nsew")
 argument | value
 --- | ---
 master | root, Frame or Toplevel
-width | slider width in px
-height | slider height in px
+width | width in px
+height | height in px
 border_width | width of border in px
 fg_color | foreground color, tuple: (light_color, dark_color) or single color or "transparent"
 border_color | border color, tuple: (light_color, dark_color) or single color
