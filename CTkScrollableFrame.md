@@ -60,6 +60,8 @@ which results in:
 
 <img width="428" alt="Bildschirm­foto 2023-02-06 um 12 32 52" src="https://user-images.githubusercontent.com/66446067/216960980-a6cb6daf-102b-448c-81a5-a0732f0a001b.png">
 
+More examples can be found here:
+https://github.com/TomSchimansky/CustomTkinter/blob/master/examples/scrollable_frame_example.py
 
 ### Arguments:
 
