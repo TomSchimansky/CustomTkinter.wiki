@@ -32,7 +32,7 @@ which results in:
 
 <img width="474" alt="Bildschirm­foto 2023-02-06 um 11 17 35" src="https://user-images.githubusercontent.com/66446067/216946002-cbff66ae-9fa8-4fbf-be91-bd3e58e32767.png">
 
-The above example can be slightly modified, so that the scrollable from completely fills the app window:
+The above example can be slightly modified, so that the scrollable frame completely fills the app window:
 ```python
 class MyFrame(customtkinter.CTkScrollableFrame):
     def __init__(self, master, **kwargs):
