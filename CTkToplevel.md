@@ -1,8 +1,8 @@
-CTkToplevel works exactly like the `Tkinter.Toplevel`, and should be used to create more than one window.
+The CTkToplevel class is used to create additional windows. For a CTkToplevel window, there is no additional call of `.mainloop()` needed, it opens right when it's created.
 
 ### Example Code:
 
-The following example shows how to create a secondar toplevel window, whch can be opened from the main app widnow. Before the toplevel window gets created, it is checked if the window already exists, to prevent opening the same window multiple times.
+The following example shows how to create a toplevel window, which can be opened from the main app widnow. Before the toplevel window gets created, it is checked if the window already exists, to prevent opening the same window multiple times.
 ```python
 import customtkinter
 
