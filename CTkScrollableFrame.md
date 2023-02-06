@@ -3,13 +3,27 @@ Standard scrollable frame with vertical orientation:
 ```python
 scrollable_frame = customtkinter.CTkScrollableFrame(master=root_tk, width=200, height=200)
 ```
-Horizontal orientation:
+Scrollable frame structured into a class:
 ```python
-scrollable_frame = customtkinter.CTkScrollableFrame(master=root_tk, width=200, height=200, orientation="horizontal")
-```
-Frame with title:
-```python
-scrollable_frame = customtkinter.CTkScrollableFrame(master=root_tk, width=200, height=200, label_text="frame title")
+import customtkinter
+
+
+class MyFrame(customtkinter.CTkScrollableFrame):
+    def __init__(self, master, **kwargs):
+        super().__init__(master, **kwargs)
+        # add widgets onto the frame...
+
+
+class App(customtkinter.CTk):
+    def __init__(self):
+        super().__init__()
+
+        self.my_frame = MyFrame(master=self, width=300, height=200)
+        self.my_frame.grid(row=0, column=0, padx=20, pady=20)
+
+
+app = App()
+app.mainloop()
 ```
 
 ### Arguments:
