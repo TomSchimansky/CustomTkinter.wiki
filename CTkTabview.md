@@ -1,9 +1,7 @@
-## Widget will be available with version 5.0.0!
-
-<img width="708" alt="Bildschirmfoto 2022-10-13 um 23 14 27" src="https://user-images.githubusercontent.com/66446067/195711943-1533bcc0-3203-4ed2-8dd1-dc653ae897f7.png">
+The CTkTabview creates a tabview, similar to a notebook in tkinter. The tabs, which are created with `.add("<tab-name>")` are CTkFrames and can be used like CTkFrames. Any widgets can be placed on them.
 
 #### Example Code:
-Recommended usage:
+Example without using classes (not recommended):
 ```python
 tabview = customtkinter.CTkTabview(app)
 tabview.pack(padx=20, pady=20)
@@ -15,20 +13,45 @@ tabview.set("tab 2")  # set currently visible tab
 button_1 = customtkinter.Button(tabview.tab("tab 1"))
 button.pack(padx=20, pady=20)
 ```
-
 It's also possible to save tabs in extra variables:
 ```python
-tabview = customtkinter.CTkTabview(app)
-tabview.pack(padx=20, pady=20)
-
 tab_1 = tabview.add("tab 1")
 tab_2 = tabview.add("tab 2")
-tabview.set("tab 2")
 
 button_1 = customtkinter.Button(tab_1)
-button.pack(padx=20, pady=20)
 ```
-The tabs are instances of CTkFrame, so any widgets can be placed on them.
+Example with classes (recommended):
+```python
+import customtkinter
+
+
+class MyTabView(customtkinter.CTkTabview):
+    def __init__(self, master, **kwargs):
+        super().__init__(master, **kwargs)
+
+        # create tabs
+        self.add("tab 1")
+        self.add("tab 2")
+
+        # add widgets on tabs
+        self.label = customtkinter.CTkLabel(master=self.tab("tab 1"))
+        self.label.grid(row=0, column=0, padx=20, pady=10)
+
+
+class App(customtkinter.CTk):
+    def __init__(self):
+        super().__init__()
+
+        self.tab_view = MyTabView(master=self)
+        self.tab_view.grid(row=0, column=0, padx=20, pady=20)
+
+
+app = App()
+app.mainloop()
+```
+which results in:
+
+<img width="452" alt="Bildschirm­foto 2023-02-06 um 12 03 34" src="https://user-images.githubusercontent.com/66446067/216955526-3368f552-b23e-4207-a89f-c5bee81b6c3d.png">
 
 
 #### Arguments:
