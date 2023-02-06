@@ -11,7 +11,7 @@ app.title("CTk example")
 
 app.mainloop()
 ```
-Structure of a simple program with classes:
+Structure of a simple program with classes (recommended):
 ```python
 import customtkinter
 
