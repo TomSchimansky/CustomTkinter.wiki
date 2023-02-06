@@ -32,6 +32,35 @@ which results in:
 
 <img width="474" alt="Bildschirm­foto 2023-02-06 um 11 17 35" src="https://user-images.githubusercontent.com/66446067/216946002-cbff66ae-9fa8-4fbf-be91-bd3e58e32767.png">
 
+The above example can be slightly modified, so that the scrollable from completely fills the app window:
+```python
+class MyFrame(customtkinter.CTkScrollableFrame):
+    def __init__(self, master, **kwargs):
+        super().__init__(master, **kwargs)
+
+        # add widgets onto the frame...
+        self.label = customtkinter.CTkLabel(self)
+        self.label.grid(row=0, column=0, padx=20)
+
+
+class App(customtkinter.CTk):
+    def __init__(self):
+        super().__init__()
+        self.grid_rowconfigure(0, weight=1)
+        self.grid_columnconfigure(0, weight=1)
+
+        self.my_frame = MyFrame(master=self, width=300, height=200, corner_radius=0, fg_color="transparent")
+        self.my_frame.grid(row=0, column=0, sticky="nsew")
+
+
+app = App()
+app.mainloop()
+```
+which results in:
+
+<img width="428" alt="Bildschirm­foto 2023-02-06 um 12 32 52" src="https://user-images.githubusercontent.com/66446067/216960980-a6cb6daf-102b-448c-81a5-a0732f0a001b.png">
+
+
 ### Arguments:
 
 argument | value
