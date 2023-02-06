@@ -1,9 +1,4 @@
-Theoretically you could also use the normal `tkinter.Tk` class to create a window and place CTK widgets on it,
-but it is highly recommended to use the `customtkinter.CTk` to create the window if you use CustomTkinter.
-Because only with the `CTk` window you get a dark window background and header which adapts to the dark/light mode
-set by `customtkinter.set_appearance_mode(...)`.
-
-Apart from the changing background and header color, the `CTk` class behaves exactly like the `tkinter.Tk` class.
+The CTk class creates the basis of any CustomTkinter program, it creates the main app window. During the runtime of a program there should only be one instance of these class with a single call of the `.mainloop()` method, which starts the app. Additional windows are created using the CTkToplevel class.
 
 ### Example Code:
 Structure of a CustomTkinter program without any class (not recommended):
