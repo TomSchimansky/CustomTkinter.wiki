@@ -11,7 +11,10 @@ import customtkinter
 class MyFrame(customtkinter.CTkScrollableFrame):
     def __init__(self, master, **kwargs):
         super().__init__(master, **kwargs)
+
         # add widgets onto the frame...
+        self.label = customtkinter.CTkLabel(self)
+        self.label.grid(row=0, column=0, padx=20)
 
 
 class App(customtkinter.CTk):
@@ -27,8 +30,7 @@ app.mainloop()
 ```
 which results in:
 
-<img width="486" alt="Bildschirm­foto 2023-02-06 um 11 13 39" src="https://user-images.githubusercontent.com/66446067/216945099-68d7d492-e674-4367-88f5-84932ba1b0bf.png">
-
+<img width="474" alt="Bildschirm­foto 2023-02-06 um 11 17 35" src="https://user-images.githubusercontent.com/66446067/216946002-cbff66ae-9fa8-4fbf-be91-bd3e58e32767.png">
 
 ### Arguments:
 
