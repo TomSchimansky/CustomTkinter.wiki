@@ -6,27 +6,35 @@ set by `customtkinter.set_appearance_mode(...)`.
 Apart from the changing background and header color, the `CTk` class behaves exactly like the `tkinter.Tk` class.
 
 ### Example Code:
-
+Structure of a CustomTkinter program without any class (not recommended):
 ```python
 app = customtkinter.CTk()
-app.geometry(f"{600}x{500}")
+app.geometry("600x500")
 app.title("CTk example")
 
 ... program ...
 
 app.mainloop()
 ```
+Structure of a simple program with classes:
 ```python
+import customtkinter
+
+
 class App(customtkinter.CTk):
     def __init__(self):
         super().__init__()
-
-        self.geometry(f"{600}x{500}")
+        self.geometry("600x500")
         self.title("CTk example")
 
-        ... create widgets ...
+        # add widgets to app
+        self.button = customtkinter.CTkButton(self, command=self.button_click)
+        self.button.grid(row=0, column=0, padx=20, pady=10)
 
-    ... program methods ...
+    # add methods to app
+    def button_click(self):
+        print("button click")
+
 
 app = App()
 app.mainloop()
