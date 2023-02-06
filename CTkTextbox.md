@@ -1,6 +1,5 @@
-## Widget will be available with version 5.0.0!
-
-<img width="311" alt="Bildschirmfoto 2022-10-14 um 19 15 30" src="https://user-images.githubusercontent.com/66446067/195904287-ce246bca-4b20-46d8-aa93-f2729e43449e.png">
+The CTkTextbox class creates a textbox, which is scrollable in vertical and horizontal direction (with `wrap='none'`). The `insert`, `get`
+ and `delete` methods are based on indices, which are explained here: https://anzeljg.github.io/rin2/book2/2405/docs/tkinter/text-index.html
 
 #### Example Code:
 ```python
@@ -9,9 +8,31 @@ textbox.grid(row=0, column=0)
 
 textbox.insert("0.0", "new text to insert")  # insert at line 0 character 0
 text = textbox.get("0.0", "end")  # get text from line 0 character 0 till the end
-
+textbox.delete("0.0", "end")  # delete all text
 textbox.configure(state="disabled")  # configure textbox to be read-only
 ```
+Example program where the textbox completely fills the window: 
+```python
+import customtkinter
+
+
+class App(customtkinter.CTk):
+    def __init__(self):
+        super().__init__()
+        self.grid_rowconfigure(0, weight=1)  # configure grid system
+        self.grid_columnconfigure(0, weight=1)
+
+        self.textbox = customtkinter.CTkTextbox(master=self, width=400, corner_radius=0)
+        self.textbox.grid(row=0, column=0, sticky="nsew")
+        self.textbox.insert("0.0", "Some example text!\n" * 50)
+
+
+app = App()
+app.mainloop()
+```
+which results in:
+
+<img width="512" alt="Bildschirm­foto 2023-02-06 um 12 24 45" src="https://user-images.githubusercontent.com/66446067/216959553-959ca280-8e80-4b38-8fd3-a5ab585437a5.png">
 
 #### Arguments:
 
