@@ -26,6 +26,7 @@ app = App()
 app.mainloop()
 ```
 which results in:
+
 <img width="486" alt="Bildschirm­foto 2023-02-06 um 11 13 39" src="https://user-images.githubusercontent.com/66446067/216945099-68d7d492-e674-4367-88f5-84932ba1b0bf.png">
 
 
