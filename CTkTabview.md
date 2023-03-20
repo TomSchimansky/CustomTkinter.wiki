@@ -11,7 +11,7 @@ tabview.add("tab 2")  # add tab at the end
 tabview.set("tab 2")  # set currently visible tab
 
 button_1 = customtkinter.Button(tabview.tab("tab 1"))
-button.pack(padx=20, pady=20)
+button_1.pack(padx=20, pady=20)
 ```
 It's also possible to save tabs in extra variables:
 ```python
