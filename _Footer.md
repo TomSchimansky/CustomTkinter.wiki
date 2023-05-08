@@ -1,1 +1,1 @@
-[CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) by Tom Schimansky 2022
+[CustomTkinter](https://customtkinter.tomschimansky.com) by Tom Schimansky 2022
